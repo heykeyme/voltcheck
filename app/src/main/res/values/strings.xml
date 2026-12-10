@@ -88,14 +88,11 @@
     <!-- ===== About ===== -->
     <string name="about_title">About VoltCheck</string>
     <string name="about_subtitle">Electricity bill estimator · ICT602 individual assignment</string>
-    <string name="about_photo">Photo</string>
-    <string name="cd_student_photo">Student photo</string>
-    <!-- TODO: replace these placeholders with your own details -->
-    <string name="student_name">[YOUR FULL NAME]</string>
-    <string name="student_id">Student ID: 20XXXXXXXX</string>
+    <string name="student_name">MUHAMMAD NOOR HAKIMI BIN ABDUL HALIM</string>
+    <string name="student_id">Student ID: 2023582335</string>
     <string name="course_name">ICT602 — Mobile Technology and Development</string>
     <string name="github_label">Source code on GitHub</string>
-    <string name="github_url">https://github.com/your-username/VoltCheck</string>
+    <string name="github_url">https://github.com/heykeyme/voltcheck</string>
     <string name="how_to_use">How to use</string>
     <string name="how_step_1">On Calculate, pick the month, enter the kWh used (1–1000) and a rebate (0–5%), then tap CALCULATE.</string>
     <string name="how_step_2">Check the total charges and final cost, then tap SAVE TO HISTORY.</string>
@@ -111,7 +108,7 @@
     <string name="tariff_b3_rate">51.6</string>
     <string name="tariff_b4_range">601 – 1000</string>
     <string name="tariff_b4_rate">54.6</string>
-    <string name="copyright">© 2026 [YOUR FULL NAME]. All rights reserved.</string>
+    <string name="copyright">© 2026 MUHAMMAD NOOR HAKIMI BIN ABDUL HALIM. All rights reserved.</string>
 
     <!-- ===== Messages used by Java ===== -->
     <!-- Validation -->

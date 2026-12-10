@@ -56,39 +56,9 @@
                 android:paddingEnd="20dp"
                 android:paddingBottom="20dp">
 
-                <!-- Photo: replace ic_user with your picture, e.g. @drawable/student_photo -->
-                <FrameLayout
-                    android:layout_width="92dp"
-                    android:layout_height="108dp"
-                    android:background="@drawable/bg_dashed_white">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="match_parent"
-                        android:gravity="center"
-                        android:orientation="vertical">
-
-                        <ImageView
-                            android:id="@+id/ivStudentPhoto"
-                            android:layout_width="26dp"
-                            android:layout_height="26dp"
-                            android:contentDescription="@string/cd_student_photo"
-                            android:src="@drawable/ic_user" />
-
-                        <TextView
-                            style="@style/VC.Text.Label"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="4dp"
-                            android:text="@string/about_photo"
-                            android:textSize="11sp" />
-                    </LinearLayout>
-                </FrameLayout>
-
                 <LinearLayout
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_marginStart="14dp"
                     android:layout_weight="1"
                     android:orientation="vertical">
 
