@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme: light only (assignment: do not use dark mode). -->
+    <style name="Base.Theme.Voltcheck" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/vc_ink</item>
+        <item name="colorOnPrimary">@color/vc_white</item>
+        <item name="colorSecondary">@color/vc_yellow</item>
+        <item name="colorOnSecondary">@color/vc_ink</item>
+        <item name="colorError">@color/vc_red</item>
+        <item name="android:colorBackground">@color/vc_cream</item>
+        <item name="colorSurface">@color/vc_white</item>
+        <item name="colorOnSurface">@color/vc_ink</item>
+        <item name="android:textColorPrimary">@color/vc_ink</item>
+        <item name="android:textColorHint">@color/vc_text_hint</item>
+        <item name="android:statusBarColor">@color/vc_yellow</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/vc_white</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+    </style>
+
+    <style name="Theme.Voltcheck" parent="Base.Theme.Voltcheck" />
+</resources>

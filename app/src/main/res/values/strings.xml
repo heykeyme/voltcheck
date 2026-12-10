@@ -1,0 +1,165 @@
+<resources>
+    <string name="app_name">VoltCheck</string>
+
+    <!-- ===== Common ===== -->
+    <string name="cd_logo">VoltCheck logo</string>
+    <string name="cd_about">About VoltCheck</string>
+    <string name="cd_back">Back</string>
+    <string name="unit_kwh">kWh</string>
+    <string name="nav_calculate">Calculate</string>
+    <string name="nav_history">History</string>
+    <string name="nav_about">About</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+
+    <!-- ===== Calculator ===== -->
+    <string name="calc_title">Estimate your bill</string>
+    <string name="calc_subtitle">Malaysian domestic block tariff · works offline</string>
+    <string name="calc_how_title">How it works</string>
+    <string name="calc_how_body">1) Pick the month  2) Enter units used (1–1000 kWh)  3) Choose a rebate  4) Tap CALCULATE.</string>
+    <string name="calc_error_title">Check your input</string>
+    <string name="calc_error_body">Units must be between 1 and 1000 kWh.</string>
+    <string name="label_billing_month">Billing month</string>
+    <string name="label_electricity_used">Electricity used</string>
+    <string name="label_rebate">Rebate</string>
+    <string name="hint_units">e.g. 350</string>
+    <string name="helper_units">Whole number from 1 to 1000 (check your TNB bill).</string>
+    <string name="error_units_inline">Please enter a value between 1 and 1000 kWh.</string>
+    <string name="slider_min">1 kWh</string>
+    <string name="slider_hint">drag or type</string>
+    <string name="slider_max">1000 kWh</string>
+    <string name="helper_rebate">Choose the rebate printed on your bill (0–5%).</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="btn_reset">Reset</string>
+    <string name="calc_placeholder">Your result will appear right here.</string>
+    <string name="label_total_charges">Total charges</string>
+    <string name="label_final_cost">Final cost</string>
+    <string name="btn_save_history">Save to history</string>
+
+    <string name="rebate_0">0%</string>
+    <string name="rebate_1">1%</string>
+    <string name="rebate_2">2%</string>
+    <string name="rebate_3">3%</string>
+    <string name="rebate_4">4%</string>
+    <string name="rebate_5">5%</string>
+
+    <string-array name="months">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+    <!-- ===== History ===== -->
+    <string name="history_title">Bill history</string>
+    <string name="history_subtitle">Tap a row to view, edit or delete</string>
+    <string name="history_col_month">Month</string>
+    <string name="history_col_final">Final cost</string>
+    <string name="history_empty_title">No bills saved yet</string>
+    <string name="history_empty_body">Calculate a bill and tap SAVE TO HISTORY. It will show up here.</string>
+
+    <!-- ===== Bill details ===== -->
+    <string name="details_bar_title">Bill details</string>
+    <string name="details_subtitle">Saved record · tap EDIT to change it</string>
+    <string name="label_month">Month</string>
+    <string name="label_rebate_row">Rebate</string>
+    <string name="btn_edit">Edit</string>
+
+    <!-- ===== Edit record ===== -->
+    <string name="edit_bar_title">Edit record</string>
+    <string name="edit_subtitle">Change the units or rebate, then tap UPDATE</string>
+    <string name="edit_notice_title">Editing a saved record</string>
+    <string name="edit_notice_body">UPDATE replaces this record in History. CANCEL keeps it as it was.</string>
+    <string name="edit_live_preview">Live preview</string>
+    <string name="edit_new_final_cost">New final cost</string>
+    <string name="btn_update">Update</string>
+
+    <!-- ===== Delete dialog ===== -->
+    <string name="delete_body_generic">This removes the bill from History. This can\'t be undone.</string>
+
+    <!-- ===== About ===== -->
+    <string name="about_title">About VoltCheck</string>
+    <string name="about_subtitle">Electricity bill estimator · ICT602 individual assignment</string>
+    <string name="about_photo">Photo</string>
+    <string name="cd_student_photo">Student photo</string>
+    <!-- TODO: replace these placeholders with your own details -->
+    <string name="student_name">[YOUR FULL NAME]</string>
+    <string name="student_id">Student ID: 20XXXXXXXX</string>
+    <string name="course_name">ICT602 — Mobile Technology and Development</string>
+    <string name="github_label">Source code on GitHub</string>
+    <string name="github_url">https://github.com/your-username/VoltCheck</string>
+    <string name="how_to_use">How to use</string>
+    <string name="how_step_1">On Calculate, pick the month, enter the kWh used (1–1000) and a rebate (0–5%), then tap CALCULATE.</string>
+    <string name="how_step_2">Check the total charges and final cost, then tap SAVE TO HISTORY.</string>
+    <string name="how_step_3">Open History and tap any month to see its full details.</string>
+    <string name="how_step_4">Use EDIT to change a record or DELETE to remove it.</string>
+    <string name="tariff_units">Units used</string>
+    <string name="tariff_rate">Sen per unit</string>
+    <string name="tariff_b1_range">1 – 200</string>
+    <string name="tariff_b1_rate">21.8</string>
+    <string name="tariff_b2_range">201 – 300</string>
+    <string name="tariff_b2_rate">33.4</string>
+    <string name="tariff_b3_range">301 – 600</string>
+    <string name="tariff_b3_rate">51.6</string>
+    <string name="tariff_b4_range">601 – 1000</string>
+    <string name="tariff_b4_rate">54.6</string>
+    <string name="copyright">© 2026 [YOUR FULL NAME]. All rights reserved.</string>
+
+    <!-- ===== Messages used by Java ===== -->
+    <!-- Validation -->
+    <string name="error_units_empty">Please enter the units used (1–1000 kWh).</string>
+    <string name="error_units_whole">Whole numbers only, from 1 to 1000.</string>
+    <string name="error_units_low">Too low — the minimum is 1 kWh.</string>
+    <string name="error_units_high">Too high — the maximum is 1000 kWh.</string>
+    <string name="calc_error_body_entered">Units must be between 1 and 1000 kWh. You entered %1$s.</string>
+    <string name="helper_units_ok">Looks good — %1$d kWh this month.</string>
+    <string name="helper_units_was">Was %1$d kWh — now %2$d kWh.</string>
+    <string name="calc_placeholder_fix">Fix the highlighted field to see your result.</string>
+
+    <!-- Result -->
+    <string name="estimate_title">Your estimate · %1$s</string>
+    <string name="estimate_tag">%1$d kWh · %2$d%%</string>
+    <string name="block_first">First %1$d kWh × %2$s sen</string>
+    <string name="block_next">Next %1$d kWh × %2$s sen</string>
+    <string name="rebate_label">Rebate (%1$d%%)</string>
+    <string name="minus_amount">− %1$s</string>
+
+    <!-- History -->
+    <plurals name="history_count">
+        <item quantity="one">%1$d saved bill · tap a row to view, edit or delete</item>
+        <item quantity="other">%1$d saved bills · tap a row to view, edit or delete</item>
+    </plurals>
+    <string name="history_load_failed">Couldn\'t load your bills</string>
+    <string name="saved_to_history">%1$s bill saved to History</string>
+    <string name="undo">Undo</string>
+    <string name="undo_done">Save undone — the bill was removed.</string>
+
+    <!-- Details / delete -->
+    <string name="details_title">%1$s bill</string>
+    <string name="details_unit">%1$d kWh</string>
+    <string name="details_rebate">%1$d%%  (− %2$s)</string>
+    <string name="delete_title">Delete %1$s record?</string>
+    <string name="delete_body">This removes the %1$s bill (%2$d kWh · %3$s) from History. This can\'t be undone.</string>
+    <string name="deleted">%1$s bill deleted.</string>
+
+    <!-- Edit -->
+    <string name="edit_title">Edit %1$s bill</string>
+    <string name="preview_invalid">Enter 1–1000 kWh to see the new cost.</string>
+    <string name="preview_change_up">Was %1$s → +%2$s</string>
+    <string name="preview_change_down">Was %1$s → −%2$s</string>
+    <string name="preview_change_same">Same as before (%1$s)</string>
+    <string name="no_value">—</string>
+    <string name="updated">%1$s bill updated.</string>
+
+    <!-- Database -->
+    <string name="error_database">Something went wrong saving to the phone\'s database. Please try again.</string>
+    <string name="error_bill_missing">This bill no longer exists.</string>
+</resources>

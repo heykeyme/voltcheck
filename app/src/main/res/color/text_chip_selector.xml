@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Rebate chip text: yellow on black when selected, black otherwise -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/vc_yellow" android:state_checked="true" />
+    <item android:color="@color/vc_ink" />
+</selector>

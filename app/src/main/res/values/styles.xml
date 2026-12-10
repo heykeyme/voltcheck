@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Parent styles: "VC.Text.Body" inherits from "VC.Text", which inherits from "VC" -->
+    <style name="VC" />
+    <style name="VC.Text" />
+
+    <!-- ============ Text styles ============ -->
+
+    <!-- App name in the top bar -->
+    <style name="VC.Text.AppBar">
+        <item name="android:textColor">@color/vc_ink</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+
+    <!-- Title in the top bar of inner pages (Bill details, Edit record) -->
+    <style name="VC.Text.AppBarSmall">
+        <item name="android:textColor">@color/vc_ink</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+
+    <!-- Page heading, e.g. "Estimate your bill" -->
+    <style name="VC.Text.Heading">
+        <item name="android:textColor">@color/vc_ink</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+
+    <!-- Grey line under a heading -->
+    <style name="VC.Text.Subtitle">
+        <item name="android:textColor">@color/vc_text_muted</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Small caps label above a field, e.g. "BILLING MONTH" -->
+    <style name="VC.Text.Label">
+        <item name="android:textColor">@color/vc_ink</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- Bold title inside a notice card -->
+    <style name="VC.Text.CardTitle">
+        <item name="android:textColor">@color/vc_ink</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Normal body text -->
+    <style name="VC.Text.Body">
+        <item name="android:textColor">@color/vc_ink</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:lineSpacingExtra">2sp</item>
+    </style>
+
+    <!-- Small helper text under a field -->
+    <style name="VC.Text.Caption">
+        <item name="android:textColor">@color/vc_text_muted</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Numbers and money, e.g. "RM 202.39" -->
+    <style name="VC.Text.Money">
+        <item name="android:textColor">@color/vc_ink</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="VC.Text.Money.Large">
+        <item name="android:textSize">26sp</item>
+    </style>
+
+    <!-- Text on a button -->
+    <style name="VC.Text.Button">
+        <item name="android:textColor">@color/vc_ink</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- Bottom navigation label -->
+    <style name="VC.Text.Nav">
+        <item name="android:textColor">@color/vc_ink</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- ============ Component styles ============ -->
+
+    <!-- 24dp line icon -->
+    <style name="VC.Icon">
+        <item name="android:layout_width">24dp</item>
+        <item name="android:layout_height">24dp</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <!-- 16dp icon used beside helper text -->
+    <style name="VC.Icon.Small">
+        <item name="android:layout_width">18dp</item>
+        <item name="android:layout_height">18dp</item>
+    </style>
+
+    <!-- Rebate chip (0% - 5%) inside a RadioGroup -->
+    <style name="VC.RebateChip">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginEnd">6dp</item>
+        <item name="android:background">@drawable/bg_chip_selector</item>
+        <item name="android:button">@null</item>
+        <item name="buttonCompat">@null</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="android:paddingEnd">3dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:textColor">@color/text_chip_selector</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Bottom navigation item (icon + label) -->
+    <style name="VC.NavItem">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginStart">6dp</item>
+        <item name="android:layout_marginEnd">6dp</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+    </style>
+
+    <!-- One row in a details table (label left, value right) -->
+    <style name="VC.DetailRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+    </style>
+
+    <!-- Thin divider between detail rows -->
+    <style name="VC.Divider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/vc_divider</item>
+    </style>
+
+</resources>

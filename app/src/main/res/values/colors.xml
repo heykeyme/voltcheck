@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- VoltCheck neobrutalism palette (light mode only) -->
+    <color name="vc_ink">#111111</color>
+    <color name="vc_cream">#FFF4E0</color>
+    <color name="vc_white">#FFFFFF</color>
+    <color name="vc_yellow">#FFD43B</color>
+    <color name="vc_cyan">#6BE4F5</color>
+    <color name="vc_red">#FF5C5C</color>
+    <color name="vc_green">#B6F36A</color>
+    <color name="vc_purple">#B8A6FF</color>
+    <color name="vc_pink">#FF70B8</color>
+    <color name="vc_orange">#FF9F43</color>
+
+    <!-- Text greys -->
+    <color name="vc_text_muted">#55524C</color>
+    <color name="vc_text_hint">#9A968E</color>
+    <color name="vc_divider">#E3DED3</color>
+
+    <!-- Dim behind dialogs -->
+    <color name="vc_scrim">#99000000</color>
+</resources>

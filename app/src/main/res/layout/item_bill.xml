@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    One row of the History ListView: shows MONTH and FINAL COST only.
+    The badge colour changes per month (set later in Java).
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="84dp"
+    android:background="@drawable/bg_card_white"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="14dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="4dp">
+
+    <!-- Month badge, e.g. JAN -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardBadge"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        app:cardBackgroundColor="@color/vc_pink"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="0dp"
+        app:strokeColor="@color/vc_ink"
+        app:strokeWidth="2.5dp">
+
+        <TextView
+            android:id="@+id/tvBadge"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fontFamily="sans-serif-black"
+            android:gravity="center"
+            android:textAllCaps="true"
+            android:textColor="@color/vc_ink"
+            android:textSize="16sp"
+            tools:text="Jan" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvMonth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-black"
+            android:textColor="@color/vc_ink"
+            android:textSize="17sp"
+            tools:text="January" />
+
+        <TextView
+            style="@style/VC.Text.Caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_final_cost" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvFinalCost"
+        style="@style/VC.Text.Money"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="RM 31.07" />
+
+    <ImageView
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:layout_marginStart="10dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_chevron_right" />
+
+</LinearLayout>

@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Screen 06 · EDIT RECORD
+    Same inputs as the calculator, pre-filled with the saved bill.
+    The live preview updates as the user changes units or rebate (Java later).
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vc_yellow"
+    android:orientation="vertical">
+
+    <!-- ===== Top bar with back button ===== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:background="@drawable/bg_top_bar"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="3dp">
+
+        <FrameLayout
+            android:id="@+id/btnBack"
+            android:layout_width="47dp"
+            android:layout_height="47dp"
+            android:background="@drawable/bg_box_white"
+            android:clickable="true"
+            android:contentDescription="@string/cd_back"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"
+            android:paddingEnd="3dp"
+            android:paddingBottom="3dp">
+
+            <ImageView
+                style="@style/VC.Icon"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_arrow_left" />
+        </FrameLayout>
+
+        <TextView
+            style="@style/VC.Text.AppBarSmall"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_weight="1"
+            android:text="@string/edit_bar_title" />
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/vc_cream"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="20dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="24dp">
+
+            <TextView
+                android:id="@+id/tvEditTitle"
+                style="@style/VC.Text.Heading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="Edit May bill" />
+
+            <TextView
+                style="@style/VC.Text.Subtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/edit_subtitle" />
+
+            <!-- Helpful notice -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/bg_card_purple"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingTop="16dp"
+                android:paddingEnd="20dp"
+                android:paddingBottom="20dp">
+
+                <FrameLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="@drawable/bg_icon_circle">
+
+                    <ImageView
+                        style="@style/VC.Icon"
+                        android:layout_gravity="center"
+                        android:src="@drawable/ic_book_open" />
+                </FrameLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/VC.Text.CardTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/edit_notice_title" />
+
+                    <TextView
+                        style="@style/VC.Text.Body"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="@string/edit_notice_body" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Month -->
+            <TextView
+                style="@style/VC.Text.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:labelFor="@id/spMonth"
+                android:text="@string/label_billing_month" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_card_white"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="4dp">
+
+                <ImageView
+                    style="@style/VC.Icon"
+                    android:src="@drawable/ic_calendar" />
+
+                <Spinner
+                    android:id="@+id/spMonth"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:dropDownVerticalOffset="8dp"
+                    android:entries="@array/months"
+                    android:paddingStart="4dp"
+                    android:popupBackground="@drawable/bg_spinner_popup"
+                    android:spinnerMode="dropdown" />
+
+                <FrameLayout
+                    android:layout_width="37dp"
+                    android:layout_height="37dp"
+                    android:background="@drawable/bg_box_yellow"
+                    android:paddingEnd="3dp"
+                    android:paddingBottom="3dp">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_gravity="center"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_chevron_down" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <!-- Units -->
+            <TextView
+                style="@style/VC.Text.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:labelFor="@id/etUnits"
+                android:text="@string/label_electricity_used" />
+
+            <LinearLayout
+                android:id="@+id/boxUnits"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_card_white"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingEnd="18dp"
+                android:paddingBottom="4dp">
+
+                <ImageView
+                    android:id="@+id/ivUnitsIcon"
+                    style="@style/VC.Icon"
+                    android:src="@drawable/ic_bolt" />
+
+                <EditText
+                    android:id="@+id/etUnits"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:fontFamily="monospace"
+                    android:hint="@string/hint_units"
+                    android:importantForAutofill="no"
+                    android:inputType="number"
+                    android:maxLength="4"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="8dp"
+                    android:textColor="@color/vc_ink"
+                    android:textColorHint="@color/vc_text_hint"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    tools:text="600" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_pill_yellow"
+                    android:fontFamily="monospace"
+                    android:paddingStart="8dp"
+                    android:paddingTop="3dp"
+                    android:paddingEnd="8dp"
+                    android:paddingBottom="3dp"
+                    android:text="@string/unit_kwh"
+                    android:textColor="@color/vc_ink"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutUnitsHelper"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <ImageView
+                    style="@style/VC.Icon.Small"
+                    android:src="@drawable/ic_info" />
+
+                <TextView
+                    android:id="@+id/tvUnitsHelper"
+                    style="@style/VC.Text.Caption"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:text="@string/helper_units"
+                    tools:text="Was 551 kWh — now 600 kWh." />
+            </LinearLayout>
+
+            <!-- Inline error (hidden until input is invalid) -->
+            <LinearLayout
+                android:id="@+id/layoutUnitsError"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_error_inline"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="10dp"
+                android:visibility="gone">
+
+                <ImageView
+                    style="@style/VC.Icon.Small"
+                    android:src="@drawable/ic_alert" />
+
+                <TextView
+                    android:id="@+id/tvUnitsError"
+                    style="@style/VC.Text.Caption"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:text="@string/error_units_inline"
+                    android:textColor="@color/vc_ink"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <SeekBar
+                android:id="@+id/sbUnits"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="10dp"
+                android:max="1000"
+                android:paddingStart="13dp"
+                android:paddingEnd="13dp"
+                android:progress="1"
+                android:progressDrawable="@drawable/bg_seek_track"
+                android:splitTrack="false"
+                android:thumb="@drawable/bg_seek_thumb"
+                tools:progress="600" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="monospace"
+                    android:text="@string/slider_min"
+                    android:textColor="@color/vc_text_muted"
+                    android:textSize="11sp" />
+
+                <TextView
+                    style="@style/VC.Text.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/slider_hint"
+                    android:textSize="11sp" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="monospace"
+                    android:gravity="end"
+                    android:text="@string/slider_max"
+                    android:textColor="@color/vc_text_muted"
+                    android:textSize="11sp" />
+            </LinearLayout>
+
+            <!-- Rebate -->
+            <TextView
+                style="@style/VC.Text.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:labelFor="@id/rgRebate"
+                android:text="@string/label_rebate" />
+
+            <RadioGroup
+                android:id="@+id/rgRebate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:checkedButton="@id/rbRebate0"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/rbRebate0"
+                    style="@style/VC.RebateChip"
+                    android:text="@string/rebate_0" />
+
+                <RadioButton
+                    android:id="@+id/rbRebate1"
+                    style="@style/VC.RebateChip"
+                    android:text="@string/rebate_1" />
+
+                <RadioButton
+                    android:id="@+id/rbRebate2"
+                    style="@style/VC.RebateChip"
+                    android:text="@string/rebate_2" />
+
+                <RadioButton
+                    android:id="@+id/rbRebate3"
+                    style="@style/VC.RebateChip"
+                    android:text="@string/rebate_3" />
+
+                <RadioButton
+                    android:id="@+id/rbRebate4"
+                    style="@style/VC.RebateChip"
+                    android:text="@string/rebate_4" />
+
+                <RadioButton
+                    android:id="@+id/rbRebate5"
+                    style="@style/VC.RebateChip"
+                    android:layout_marginEnd="0dp"
+                    android:text="@string/rebate_5" />
+            </RadioGroup>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    style="@style/VC.Icon.Small"
+                    android:src="@drawable/ic_percent" />
+
+                <TextView
+                    style="@style/VC.Text.Caption"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:text="@string/helper_rebate" />
+            </LinearLayout>
+
+            <!-- ===== Live preview ===== -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:background="@drawable/bg_dashed_white"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/VC.Text.Label"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/edit_live_preview" />
+
+                    <TextView
+                        android:id="@+id/tvPreviewTag"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_pill_cyan"
+                        android:fontFamily="monospace"
+                        android:paddingStart="8dp"
+                        android:paddingTop="3dp"
+                        android:paddingEnd="8dp"
+                        android:paddingBottom="3dp"
+                        android:textColor="@color/vc_ink"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        tools:text="600 kWh · 3%" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/VC.Text.Body"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/label_total_charges"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvPreviewTotal"
+                        style="@style/VC.Text.Money"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:text="RM 231.80" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tvPreviewRebateLabel"
+                        style="@style/VC.Text.Body"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textSize="15sp"
+                        tools:text="Rebate (3%)" />
+
+                    <TextView
+                        android:id="@+id/tvPreviewRebate"
+                        style="@style/VC.Text.Money"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        tools:text="− RM 6.95" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_card_yellow"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingStart="16dp"
+                    android:paddingTop="12dp"
+                    android:paddingEnd="20dp"
+                    android:paddingBottom="16dp">
+
+                    <TextView
+                        style="@style/VC.Text.Label"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/edit_new_final_cost" />
+
+                    <TextView
+                        android:id="@+id/tvPreviewFinal"
+                        style="@style/VC.Text.Money"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="end"
+                        android:textSize="22sp"
+                        tools:text="RM 224.85" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvPreviewChange"
+                    style="@style/VC.Text.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:textColor="@color/vc_ink"
+                    android:textStyle="bold"
+                    tools:text="Was RM 202.39 → +RM 22.46" />
+            </LinearLayout>
+
+            <!-- ===== Update / Cancel ===== -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/btnUpdate"
+                    android:layout_width="0dp"
+                    android:layout_height="62dp"
+                    android:layout_weight="1.5"
+                    android:background="@drawable/bg_card_yellow"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingEnd="4dp"
+                    android:paddingBottom="4dp">
+
+                    <ImageView
+                        style="@style/VC.Icon"
+                        android:src="@drawable/ic_check" />
+
+                    <TextView
+                        style="@style/VC.Text.Button"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:text="@string/btn_update" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/btnCancel"
+                    style="@style/VC.Text.Button"
+                    android:layout_width="0dp"
+                    android:layout_height="62dp"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_card_white"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
+                    android:gravity="center"
+                    android:paddingEnd="4dp"
+                    android:paddingBottom="4dp"
+                    android:text="@string/btn_cancel" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>
