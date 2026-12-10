@@ -93,6 +93,8 @@
     <string name="course_name">ICT602 — Mobile Technology and Development</string>
     <string name="github_label">Source code on GitHub</string>
     <string name="github_url">https://github.com/heykeyme/voltcheck</string>
+    <string name="cd_open_github">Open the source code on GitHub</string>
+    <string name="error_no_browser">No web browser found to open the link.</string>
     <string name="how_to_use">How to use</string>
     <string name="how_step_1">On Calculate, pick the month, enter the kWh used (1–1000) and a rebate (0–5%), then tap CALCULATE.</string>
     <string name="how_step_2">Check the total charges and final cost, then tap SAVE TO HISTORY.</string>
