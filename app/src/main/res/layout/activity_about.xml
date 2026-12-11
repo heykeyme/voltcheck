@@ -6,6 +6,7 @@
     Replace the [placeholders] in values/strings.xml with your own details.
 -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
@@ -56,9 +57,27 @@
                 android:paddingEnd="20dp"
                 android:paddingBottom="20dp">
 
+                <!-- Student photo inside the dashed frame (drawable-nodpi/student_photo.jpg) -->
+                <FrameLayout
+                    android:layout_width="92dp"
+                    android:layout_height="108dp"
+                    android:background="@drawable/bg_dashed_white"
+                    android:padding="4dp">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/ivStudentPhoto"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:contentDescription="@string/cd_student_photo"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/student_photo"
+                        app:shapeAppearanceOverlay="@style/VC.PhotoShape" />
+                </FrameLayout>
+
                 <LinearLayout
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
                     android:layout_weight="1"
                     android:orientation="vertical">
 
