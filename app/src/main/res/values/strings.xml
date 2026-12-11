@@ -14,7 +14,7 @@
 
     <!-- ===== Calculator ===== -->
     <string name="calc_title">Estimate your bill</string>
-    <string name="calc_subtitle">Malaysian domestic block tariff · works offline</string>
+    <string name="calc_subtitle">Malaysian domestic block tariff</string>
     <string name="calc_how_title">How it works</string>
     <string name="calc_how_body">1) Pick the month  2) Enter units used (1–1000 kWh)  3) Choose a rebate  4) Tap CALCULATE.</string>
     <string name="calc_error_title">Check your input</string>
