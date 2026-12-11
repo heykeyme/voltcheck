@@ -87,7 +87,7 @@
 
     <!-- ===== About ===== -->
     <string name="about_title">About VoltCheck</string>
-    <string name="about_subtitle">Electricity bill estimator · ICT602 individual assignment</string>
+    <string name="about_subtitle">Electricity bill estimator</string>
     <string name="student_name">MUHAMMAD NOOR HAKIMI BIN ABDUL HALIM</string>
     <string name="student_id">Student ID: 2023582335</string>
     <string name="course_name">ICT602 — Mobile Technology and Development</string>
